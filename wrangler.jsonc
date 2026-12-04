@@ -1,0 +1,8 @@
+{
+  "name": "leon-portfolio",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public"
+  }
+}
