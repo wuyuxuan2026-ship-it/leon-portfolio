@@ -1,5 +1,7 @@
 # Leon’s developer portfolio
 
+[Open the live portfolio](https://leon-portfolio.leon-piggyway-lab.workers.dev/)
+
 A responsive portfolio built in HTML and CSS from the [desktop and phone designs in Figma](https://www.figma.com/design/93kiQe6JPmeJoKAtdtwdxP). The three project cards open their source repositories. The site serves Inter locally under the SIL Open Font License in `public/FONT-LICENSE`.
 
 ## Run locally
